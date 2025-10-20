@@ -1,6 +1,6 @@
 services:
   gtnh:
-    image: 'itzg/minecraft-server:java25'
+    image: 'itzg/minecraft-server:java21'
     pull_policy: missing
     restart: unless-stopped
     tty: true
